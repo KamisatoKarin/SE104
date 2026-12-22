@@ -1,115 +1,27 @@
-<!-- Banner -->
+# SE104.P12 — Online Bookstore
 
-<p align="center">
-  <a href="https://www.uit.edu.vn/" title="Trường Đại học Công nghệ Thông tin" style="border: none;">
-    <img src="https://i.imgur.com/WmMnSRt.png" alt="Trường Đại học Công nghệ Thông tin | University of Information Technology" width="400">
-  </a>
-</p>
+A team coursework project for Introduction to Software Engineering (SE104) at the University of Information Technology (UIT), VNU-HCM, academic year 2024–2025.
 
-<h1 align="center" style="color: #4032a8;"><b> SE104.P12 - NHẬP MÔN CÔNG NGHỆ PHẦN MỀM </b></h1>
+## Overview
 
-<hr>
+A Flask/MySQL bookstore-management prototype with customer browsing and search, book and inventory management, order workflows, invoices, payment receipts and reporting.
 
+| Component | Location |
+| --- | --- |
+| Flask application and routes | `Using MySQL/app.py` |
+| Database helpers | `Using MySQL/utils/` |
+| HTML templates | `Using MySQL/templates/` |
+| Historical database schema and seed dump | `Using MySQL/data.sql` |
+| Historic dependency list | `Using MySQL/requirements.txt` |
 
-## 👉 GIỚI THIỆU MÔN HỌC
-<a name ='gioithieumonhoc'></a>
+## Development status
 
-- **Tên môn học**: NHẬP MÔN CÔNG NGHỆ PHẦN MỀM
-- **Mã môn học**: SE104SE104
-- **Lớp học**: SE104.P12
-- **Năm học**: 2024-2025
+Historical classroom prototype; not production-ready. Do not deploy publicly or import the historical seed dump without reviewing its contents and authorization. Existing dependencies and configuration require security review. Use a fresh virtual environment, an isolated test database and locally supplied environment variables rather than relying on the committed environment or demonstration accounts. Setup has not been re-tested during the portfolio cleanup.
 
-## 🌍 GIẢNG VIÊN HƯỚNG DẪN
-<a name="giangvien"></a>
+## Team and attribution
 
-- PGS.TS. **Đỗ Thị Thanh Tuyền** - *tuyendtt@uit.edu.vn*
+Course instructor: Đỗ Thị Thanh Tuyền.
 
-## 🧑‍💻 GIỚI THIỆU NHÓM
-<a name="banthan"></a>
-- **Sinh viên khoá**: K17
-- **Trường** : Đại học Công Nghệ Thông Tin
+Team: Lưu Đoàn Ngọc Phát, Huỳnh Danh Đạt, Bùi Nhật Phi, Hứa Hồng Khanh and Nguyễn Anh Tú. This was collaborative work; the repository and its commit history document the project, and individual feature ownership is not asserted here.
 
-## 👨‍👩‍👧‍👦 THÔNG TIN THÀNH VIÊN
-
-| MSSV       | Họ và Tên          |                                                                                  
-| ---------- | ------------------ 
-| `22521070` | Lưu Đoàn Ngọc Phát 
-| `22520211` | Huỳnh Danh Đạt     
-| `22521078` | Bùi Nhật Phi       
-| `2252xxxx` | Hứa Hồng Khanh      
-| `2252xxxx` | Nguyễn Anh Tú       
-<hr>
-
-## ✈️ ĐỒ ÁN MÔN HỌC
-<a name="doan"></a>
-- Đề tài quản lý nhà sách
-
-# Online BookStore Project
-
-Hệ thống quản lý và bán sách trực tuyến được xây dựng bằng Python Flask và MySQL
-
-
-## 📋 Yêu cầu hệ thống
-
-- Python 3.7 trở lên
-- MySQL
-- pip (Python package manager)
-
-## 🛠 Hướng dẫn cài đặt
-
-##1. Clone repository
-
-```bash
-git clone <https://github.com/KamisatoKarin/SE104.git>
-cd "Using MySQL" 
-```
-##2. Cài môi trường 
-```bash
-python -m venv venv
-venv\Scripts\activate
-```
-
-##3. Cài các requirements
-```bash
-pip install -r requirements.txt
-
-```
-
-##4.(SQL)Thiết lập cơ sở dữ liệu:
-```bash
-Tạo database MySQL mới
-Import file onlinebookstore db.sql vào MySQL
-Tạo file .env với nội dung:
-
-MYSQL_HOST=localhost
-MYSQL_USER=tên user đã tạo           
-MYSQL_PASSWORD=mk    
-MYSQL_DB=onlinebookstore     
-SECRET_KEY= Tìm trong app  
-```
-
-##5. Chạy
-```bash 
-python app.py
-```
-Thông tin thêm
-```bash
-
-## 🌐 Truy cập ứng dụng
-
-- **URL**: `http://localhost:5000`
-- **Admin Portal**: `http://localhost:5000/admin`
-  - Username: admin1
-  - Password: abc123
-- **Customer Portal**: `http://localhost:5000`
-
-## 📝 Tài khoản mặc định
-
-### Admin
-- Username: admin1 / Password: abc123
-- Username: admin2 / Password: abc1
-
-### Customer
-- Đăng ký tài khoản mới tại: `/register`
-
-```
+Third-party libraries, templates and images remain subject to their respective terms. No repository-wide open-source license or permission to redistribute all assets is asserted.
